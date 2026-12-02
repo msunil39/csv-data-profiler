@@ -36,7 +36,7 @@ def generate_markdown(report: dict) -> str:
     ]
 
     for col_name, col in columns.items():
-        issue_flag = "⚠️ Yes" if col_name in issues else "None"
+        issue_flag = "Yes" if col_name in issues else "None"
         lines.append(
             f"| {col_name} | {col['dtype']} | {col['null_pct']}% "
             f"| {col['unique_count']} | {issue_flag} |"
